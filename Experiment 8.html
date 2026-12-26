@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 8 - Student Profile Cards</title>
+    <style>
+        /* Reset default margins and set page font */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            padding: 40px 20px;
+        }
+
+        /* Flex Container matching the output box */
+        .container {
+            display: flex;
+            flex-direction: row;         /* Aligns cards left to right */
+            justify-content: center;     /* Centers cards horizontally */
+            align-items: center;         /* Centers cards vertically */
+            flex-wrap: wrap;             /* Wraps cards on smaller screens */
+            gap: 30px;                   /* Space between cards */
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
+            border: 1px solid #333;
+            background-color: #ffffff;
+        }
+
+        /* Individual Student Card */
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            width: 220px;
+            padding: 25px 15px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Blue Circular Initials Badge */
+        .avatar {
+            width: 60px;
+            height: 60px;
+            background-color: #007bff;
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 15px auto;
+        }
+
+        /* Student Details Typography */
+        .card h3 {
+            font-size: 16px;
+            color: #222222;
+            margin-bottom: 6px;
+        }
+
+        .card p {
+            font-size: 13px;
+            color: #666666;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Student 1 -->
+        <div class="card">
+            <div class="avatar">JK</div>
+            <h3>Jeet Kumar</h3>
+            <p>B.Tech - CSE</p>
+            <p>Roll No. 21CS1007</p>
+            <p>1st Year</p>
+        </div>
+
+        <!-- Student 2 -->
+        <div class="card">
+            <div class="avatar">AR</div>
+            <h3>Asha Rani</h3>
+            <p>B.Tech - IT</p>
+            <p>Roll No. 21IT1012</p>
+            <p>1st Year</p>
+        </div>
+
+        <!-- Student 3 -->
+        <div class="card">
+            <div class="avatar">RK</div>
+            <h3>Rohit Kumar</h3>
+            <p>B.Tech - ECE</p>
+            <p>Roll No. 21EC1009</p>
+            <p>1st Year</p>
+        </div>
+    </div>
+    <h5>Charu Siddharth</h5>
+    <h5>2026b01010133</h5>
+
+</body>
+</html>
