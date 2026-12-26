@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu</title>
+    <style>
+        /* Main outer border box */
+        .container {
+            border: 2px solid #333;
+            padding: 10px;
+            width: 90%;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+
+        /* 1. block: Full-width header section */
+        .header {
+            display: block;
+            background-color: #d9d9d9;
+            text-align: center;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* 2. inline: Styling specific text inside a line */
+        .highlight {
+            display: inline;
+            color: red;
+        }
+
+        /* 3. inline-block: Horizontal menu items with padding/margin */
+        .nav-inline-block {
+            margin-bottom: 10px;
+        }
+
+        .nav-inline-block a {
+            display: inline-block;
+            background-color: #add8e6;
+            color: #003366;
+            text-decoration: none;
+            padding: 8px 14px;
+            margin-right: 5px;
+            font-size: 14px;
+        }
+
+        /* 4. float: Side-by-side menu items */
+        .nav-float a {
+            float: left;
+            background-color: #90ee90;
+            color: #004d00;
+            text-decoration: none;
+            padding: 8px 14px;
+            margin-right: 5px;
+            font-size: 14px;
+        }
+
+        /* 5. clear: Prevents container collapse and content overlap */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Block Header with Inline Span -->
+        <header class="header">
+            My <span class="highlight">Website</span> Navigation
+        </header>
+
+        <!-- Navigation Menu using inline-block -->
+        <nav class="nav-inline-block">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <!-- Navigation Menu using float -->
+        <nav class="nav-float">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </nav>
+
+        <!-- Clear floated elements -->
+        <div class="clear"></div>
+    </div>
+    <h5>Charu Siddharth</h5>
+    <h5>2026b01010133</h5>
+
+</body>
+</html>
